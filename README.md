@@ -1,2 +1,3 @@
-# AppArmor_Profile_Drift_Auditor
-Auto-verified micro_utility.
+# AppArmor Profile Drift Auditor
+
+Audits `aa-status` profiles across Ubuntu & Debian hosts to flag unexpected complain-mode transitions.
