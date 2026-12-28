@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "apparmor-profile-drift-auditor"
+version = "1.0.0"
+readme = "README.md"
+requires-python = ">=3.9"
+description = "AppArmor_Profile_Drift_Auditor"
+[project.scripts]
+apparmor-profile-drift-auditor = "apparmor_profile_drift_auditor:main"
+[project.urls]
+Homepage = "https://github.com/Spaceman4u42/AppArmor_Profile_Drift_Auditor"
+Storefront = "https://Spaceman4u42.github.io"
+Funding = "https://paypal.me/JonathanDurbin111"
+Sponsor = "https://github.com/sponsors/Spaceman4u42"
